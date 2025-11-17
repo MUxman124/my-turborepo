@@ -1,0 +1,145 @@
+name: Deploy to EC2
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'apps/**'
+      - 'packages/**'
+      - 'docker-compose*.yml'
+      - '.github/workflows/deploy-ec2.yml'
+  workflow_dispatch:
+
+env:
+  REGISTRY: ghcr.io
+
+jobs:
+  build-and-deploy:
+    name: Build Images and Deploy to EC2
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      # ========================================
+      # 1. Checkout Code
+      # ========================================
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # ========================================
+      # 2. Set up Docker Buildx
+      # ========================================
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      # ========================================
+      # 3. Login to GitHub Container Registry
+      # ========================================
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      # ========================================
+      # 4. Extract metadata for Docker images
+      # ========================================
+      - name: Extract metadata (tags, labels) for Frontend
+        id: meta-frontend
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.REGISTRY }}/${{ github.repository_owner }}/frontend
+          tags: |
+            type=sha,prefix={{branch}}-
+            type=raw,value=latest,enable={{is_default_branch}}
+
+      - name: Extract metadata (tags, labels) for Backend
+        id: meta-backend
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.REGISTRY }}/${{ github.repository_owner }}/backend
+          tags: |
+            type=sha,prefix={{branch}}-
+            type=raw,value=latest,enable={{is_default_branch}}
+
+      # ========================================
+      # 5. Build and Push Frontend Image
+      # ========================================
+      - name: Build and push Frontend Docker image
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          file: ./apps/client/Dockerfile
+          push: true
+          tags: ${{ steps.meta-frontend.outputs.tags }}
+          labels: ${{ steps.meta-frontend.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      # ========================================
+      # 6. Build and Push Backend Image
+      # ========================================
+      - name: Build and push Backend Docker image
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          file: ./apps/server/Dockerfile
+          push: true
+          tags: ${{ steps.meta-backend.outputs.tags }}
+          labels: ${{ steps.meta-backend.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      # ========================================
+      # 7. Deploy to EC2 via SSH
+      # ========================================
+      - name: Deploy to EC2
+        uses: appleboy/ssh-action@v1.0.3
+        env:
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+          REGISTRY: ${{ env.REGISTRY }}
+        with:
+          host: ${{ secrets.EC2_HOST }}
+          username: ${{ secrets.EC2_USERNAME }}
+          key: ${{ secrets.EC2_SSH_KEY }}
+          envs: GITHUB_REPOSITORY_OWNER,REGISTRY
+          script: |
+            cd ~/app
+            
+            # Login to GHCR
+            echo ${{ secrets.GITHUB_TOKEN }} | docker login $REGISTRY -u ${{ github.actor }} --password-stdin
+            
+            # Pull latest images
+            docker pull $REGISTRY/$GITHUB_REPOSITORY_OWNER/frontend:latest
+            docker pull $REGISTRY/$GITHUB_REPOSITORY_OWNER/backend:latest
+            
+            # Update docker-compose to use GHCR images
+            export GITHUB_REPOSITORY_OWNER=$GITHUB_REPOSITORY_OWNER
+            
+            # Stop and remove old containers
+            docker-compose down
+            
+            # Start new containers
+            docker-compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+            
+            # Clean up old images
+            docker image prune -af
+            
+            echo "✅ Deployment successful!"
+            docker ps
+
+      # ========================================
+      # 8. Deployment Success Notification
+      # ========================================
+      - name: Deployment Success
+        run: |
+          echo "=========================================="
+          echo "✅ DEPLOYMENT SUCCESSFUL!"
+          echo "=========================================="
+          echo "Frontend: ${{ steps.meta-frontend.outputs.tags }}"
+          echo "Backend: ${{ steps.meta-backend.outputs.tags }}"
+          echo "=========================================="

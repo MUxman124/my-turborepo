@@ -1,0 +1,31 @@
+version: '3.8'
+
+# Production overrides for docker-compose.yml
+# Usage: docker-compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+
+services:
+  frontend:
+    image: ghcr.io/${GITHUB_REPOSITORY_OWNER}/frontend:latest
+    build:
+      context: .
+      dockerfile: ./apps/client/Dockerfile
+      args:
+        - NODE_ENV=production
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  backend:
+    image: ghcr.io/${GITHUB_REPOSITORY_OWNER}/backend:latest
+    build:
+      context: .
+      dockerfile: ./apps/server/Dockerfile
+      args:
+        - NODE_ENV=production
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

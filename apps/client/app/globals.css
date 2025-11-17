@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-nunito: 'Nunito', sans-serif;
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+}
+
+.dark {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+}
+
+@layer base {
+  * {
+    font-family: var(--font-nunito), 'Nunito', sans-serif;
+  }
+  
+  body {
+    font-family: var(--font-nunito), 'Nunito', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Override Ant Design default fonts */
+.ant-btn,
+.ant-input,
+.ant-select,
+.ant-table,
+.ant-modal,
+.ant-drawer,
+.ant-menu,
+.ant-dropdown,
+.ant-tooltip,
+.ant-popover,
+.ant-card,
+.ant-form,
+.ant-checkbox,
+.ant-radio,
+.ant-switch,
+.ant-tag,
+.ant-badge,
+.ant-alert,
+.ant-message,
+.ant-notification,
+.ant-pagination,
+.ant-tabs,
+.ant-collapse,
+.ant-breadcrumb,
+.ant-steps,
+.ant-timeline,
+.ant-statistic,
+.ant-descriptions,
+.ant-empty,
+.ant-list,
+.ant-tree,
+.ant-transfer,
+.ant-calendar,
+.ant-picker,
+.ant-upload,
+.ant-progress,
+.ant-spin,
+.ant-avatar,
+.ant-divider,
+.ant-typography {
+  font-family: var(--font-nunito), 'Nunito', sans-serif !important;
+}
+
+/* Toast styling fixes */
+.Toastify__toast {
+  font-family: var(--font-nunito), 'Nunito', sans-serif !important;
+  background: #ffffff !important;
+  color: #1f2937 !important;
+}
+
+.dark .Toastify__toast {
+  background: #1f2937 !important;
+  color: #f3f4f6 !important;
+}
+
+/* Smooth transitions for theme changes */
+/* Exclude toast notifications from global transitions */
+*:not(.Toastify *) {
+  transition-property: background-color, border-color, color;
+  transition-duration: 200ms;
+  transition-timing-function: ease-in-out;
+}
+
+/* Custom scrollbar for dark mode */
+.dark ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 5px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Prose styles for rich text content */
+.prose {
+  color: inherit;
+}
+
+.prose p {
+  margin-bottom: 0.75em;
+  line-height: 1.6;
+}
+
+.prose p:last-child {
+  margin-bottom: 0;
+}
+
+.prose strong {
+  font-weight: 600;
+}
+
+.prose em {
+  font-style: italic;
+}
+
+.prose ul, .prose ol {
+  margin: 0.75em 0;
+  padding-left: 1.5em;
+}
+
+.prose li {
+  margin: 0.25em 0;
+}
+
+.prose h1, .prose h2, .prose h3, .prose h4, .prose h5, .prose h6 {
+  font-weight: 600;
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+  line-height: 1.3;
+}
+
+.prose h1 { font-size: 1.5em; }
+.prose h2 { font-size: 1.3em; }
+.prose h3 { font-size: 1.1em; }
+
+.prose a {
+  color: #3b82f6;
+  text-decoration: underline;
+}
+
+.prose a:hover {
+  color: #2563eb;
+}
+
+.dark .prose a {
+  color: #60a5fa;
+}
+
+.dark .prose a:hover {
+  color: #93c5fd;
+}

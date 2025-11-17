@@ -1,0 +1,1424 @@
+03-Jan-2025 18:33:22:3322 [error]: unhandledRejection: Cannot do exclusion on field password in inclusion projection
+MongoServerError: Cannot do exclusion on field password in inclusion projection
+    at Connection.onMessage (C:\laragon\www\PMS\server\node_modules\mongodb\lib\cmap\connection.js:202:26)
+    at MessageStream.<anonymous> (C:\laragon\www\PMS\server\node_modules\mongodb\lib\cmap\connection.js:61:60)
+    at MessageStream.emit (node:events:518:28)
+    at processIncomingData (C:\laragon\www\PMS\server\node_modules\mongodb\lib\cmap\message_stream.js:124:16)
+    at MessageStream._write (C:\laragon\www\PMS\server\node_modules\mongodb\lib\cmap\message_stream.js:33:9)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+    at _write (node:internal/streams/writable:501:10)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at TLSSocket.ondata (node:internal/streams/readable:1009:22)
+    at TLSSocket.emit (node:events:518:28)
+MongoServerError: Cannot do exclusion on field password in inclusion projection
+    at Connection.onMessage (C:\laragon\www\PMS\server\node_modules\mongodb\lib\cmap\connection.js:202:26)
+    at MessageStream.<anonymous> (C:\laragon\www\PMS\server\node_modules\mongodb\lib\cmap\connection.js:61:60)
+    at MessageStream.emit (node:events:518:28)
+    at processIncomingData (C:\laragon\www\PMS\server\node_modules\mongodb\lib\cmap\message_stream.js:124:16)
+    at MessageStream._write (C:\laragon\www\PMS\server\node_modules\mongodb\lib\cmap\message_stream.js:33:9)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+    at _write (node:internal/streams/writable:501:10)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at TLSSocket.ondata (node:internal/streams/readable:1009:22)
+    at TLSSocket.emit (node:events:518:28)
+06-Jan-2025 11:10:41:1041 [error]: unhandledRejection: Project validation failed: project_manager: A project manager is required., startDate: Start date is required.
+ValidationError: Project validation failed: project_manager: A project manager is required., startDate: Start date is required.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+ValidationError: Project validation failed: project_manager: A project manager is required., startDate: Start date is required.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+06-Jan-2025 11:18:09:189 [error]: unhandledRejection: Project validation failed: project_manager: A project manager is required., startDate: Start date is required.
+ValidationError: Project validation failed: project_manager: A project manager is required., startDate: Start date is required.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+ValidationError: Project validation failed: project_manager: A project manager is required., startDate: Start date is required.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+06-Jan-2025 11:25:42:2542 [error]: Error occurred Project validation failed: project_manager: A project manager is required., startDate: Start date is required.
+ValidationError: Project validation failed: project_manager: A project manager is required., startDate: Start date is required.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+06-Jan-2025 11:25:42:2542 [error]: ValidationError: project_manager: A project manager is required., startDate: Start date is required.
+06-Jan-2025 12:40:44:4044 [error]: Error occurred Project validation failed: project_manager: Cast to ObjectId failed for value "john" (type string) at path "project_manager" because of "BSONError", team.0: Cast to [ObjectId] failed for value "[ 'alice' ]" (type string) at path "team.0" because of "CastError", category: `Development` is not a valid enum value for path `category`.
+ValidationError: Project validation failed: project_manager: Cast to ObjectId failed for value "john" (type string) at path "project_manager" because of "BSONError", team.0: Cast to [ObjectId] failed for value "[ 'alice' ]" (type string) at path "team.0" because of "CastError", category: `Development` is not a valid enum value for path `category`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at model.$set (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:1464:12)
+    at model.$set (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:1119:16)
+    at model.Document (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:165:12)
+    at model.Model (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:123:12)
+    at new model (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4758:15)
+    at createProject (file:///C:/laragon/www/PMS/server/controller/projectController.js:8:19)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+06-Jan-2025 12:40:45:4045 [error]: ValidationError: project_manager: Cast to ObjectId failed for value "john" (type string) at path "project_manager" because of "BSONError", team.0: Cast to [ObjectId] failed for value "[ 'alice' ]" (type string) at path "team.0" because of "CastError", category: `Development` is not a valid enum value for path `category`.
+06-Jan-2025 13:08:25:825 [error]: Error occurred Project validation failed: category: `Development` is not a valid enum value for path `category`., team.0: A project cannot have more than 50 developers.
+ValidationError: Project validation failed: category: `Development` is not a valid enum value for path `category`., team.0: A project cannot have more than 50 developers.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+06-Jan-2025 13:08:25:825 [error]: ValidationError: category: `Development` is not a valid enum value for path `category`., team.0: A project cannot have more than 50 developers.
+06-Jan-2025 13:09:41:941 [error]: Error occurred category is not defined
+ReferenceError: category is not defined
+    at createProject (file:///C:/laragon/www/PMS/server/controller/projectController.js:13:5)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:280:10)
+    at Function.handle (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:175:3)
+06-Jan-2025 13:09:41:941 [error]: ReferenceError: category is not defined
+06-Jan-2025 13:10:57:1057 [error]: Error occurred Project validation failed: category: `mobile` is not a valid enum value for path `category`., team.0: A project cannot have more than 50 developers.
+ValidationError: Project validation failed: category: `mobile` is not a valid enum value for path `category`., team.0: A project cannot have more than 50 developers.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+06-Jan-2025 13:10:57:1057 [error]: ValidationError: category: `mobile` is not a valid enum value for path `category`., team.0: A project cannot have more than 50 developers.
+06-Jan-2025 13:12:52:1252 [error]: Error occurred Project validation failed: team.0: A project cannot have more than 50 developers.
+ValidationError: Project validation failed: team.0: A project cannot have more than 50 developers.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+06-Jan-2025 13:12:52:1252 [error]: ValidationError: team.0: A project cannot have more than 50 developers.
+06-Jan-2025 13:15:04:154 [error]: Error occurred Project validation failed: team.0: A project cannot have more than 50 developers.
+ValidationError: Project validation failed: team.0: A project cannot have more than 50 developers.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+06-Jan-2025 13:15:04:154 [error]: ValidationError: team.0: A project cannot have more than 50 developers.
+06-Jan-2025 13:20:12:2012 [error]: Error occurred Project validation failed: team.0: A project cannot have more than 50 developers.
+ValidationError: Project validation failed: team.0: A project cannot have more than 50 developers.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+06-Jan-2025 13:20:12:2012 [error]: ValidationError: team.0: A project cannot have more than 50 developers.
+06-Jan-2025 13:34:53:3453 [error]: Error occurred mongoose is not defined
+ReferenceError: mongoose is not defined
+    at file:///C:/laragon/www/PMS/server/controller/projectController.js:8:58
+    at Array.map (<anonymous>)
+    at createProject (file:///C:/laragon/www/PMS/server/controller/projectController.js:8:33)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:346:12)
+06-Jan-2025 13:34:53:3453 [error]: ReferenceError: mongoose is not defined
+06-Jan-2025 13:35:27:3527 [error]: Error occurred Class constructor ObjectId cannot be invoked without 'new'
+TypeError: Class constructor ObjectId cannot be invoked without 'new'
+    at file:///C:/laragon/www/PMS/server/controller/projectController.js:9:58
+    at Array.map (<anonymous>)
+    at createProject (file:///C:/laragon/www/PMS/server/controller/projectController.js:9:33)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:346:12)
+06-Jan-2025 13:35:27:3527 [error]: TypeError: Class constructor ObjectId cannot be invoked without 'new'
+06-Jan-2025 13:36:52:3652 [error]: Error occurred Project validation failed: team.0: A project cannot have more than 50 developers.
+ValidationError: Project validation failed: team.0: A project cannot have more than 50 developers.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+06-Jan-2025 13:36:52:3652 [error]: ValidationError: team.0: A project cannot have more than 50 developers.
+06-Jan-2025 13:40:07:407 [error]: Error occurred Project validation failed: team.0: A project cannot have more than 50 developers.
+ValidationError: Project validation failed: team.0: A project cannot have more than 50 developers.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+06-Jan-2025 13:40:07:407 [error]: ValidationError: team.0: A project cannot have more than 50 developers.
+06-Jan-2025 13:54:17:5417 [error]: Error occurred Cannot populate path `developers` because it is not in your schema. Set the `strictPopulate` option to false to override.
+StrictPopulateError: Cannot populate path `developers` because it is not in your schema. Set the `strictPopulate` option to false to override.
+    at getModelsMapForPopulate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:50:12)
+    at populate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4394:21)
+    at _populate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4354:5)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4326:5
+    at new Promise (<anonymous>)
+    at Function.populate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4325:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2320:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:11)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:54:20)
+06-Jan-2025 13:54:17:5417 [error]: StrictPopulateError: Cannot populate path `developers` because it is not in your schema. Set the `strictPopulate` option to false to override.
+06-Jan-2025 17:08:18:818 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:08:18:818 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:08:33:833 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:08:33:833 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:08:34:834 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:08:34:834 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:08:37:837 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:08:37:837 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:09:11:911 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:09:11:911 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:10:00:100 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:10:00:100 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:10:25:1025 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:10:25:1025 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:10:37:1037 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:10:37:1037 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:10:51:1051 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:10:51:1051 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:10:51:1051 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:10:51:1051 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:11:43:1143 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:11:43:1143 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:11:55:1155 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:11:55:1155 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:11:55:1155 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:11:55:1155 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:13:04:134 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:13:04:134 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+06-Jan-2025 17:13:04:134 [error]: Error occurred Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+    at SchemaDate.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:376:11)
+    at SchemaDate.handleSingle (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:388:15)
+    at SchemaDate.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\date.js:419:18)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2263:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getProjects (file:///C:/laragon/www/PMS/server/controller/projectController.js:60:20)
+06-Jan-2025 17:13:04:134 [error]: CastError: Cast to date failed for value "undefined" (type string) at path "endDate" for model "Project"
+07-Jan-2025 12:02:23:223 [error]: Error occurred Task validation failed: status: `Todo` is not a valid enum value for path `status`., startDate: Start date is required.
+ValidationError: Task validation failed: status: `Todo` is not a valid enum value for path `status`., startDate: Start date is required.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:02:23:223 [error]: ValidationError: status: `Todo` is not a valid enum value for path `status`., startDate: Start date is required.
+07-Jan-2025 12:11:06:116 [error]: Error occurred Task validation failed: status: `Todo` is not a valid enum value for path `status`.
+ValidationError: Task validation failed: status: `Todo` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:11:06:116 [error]: ValidationError: status: `Todo` is not a valid enum value for path `status`.
+07-Jan-2025 12:16:37:1637 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:16:37:1637 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:20:45:2045 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:20:45:2045 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:21:17:2117 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:21:17:2117 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:22:41:2241 [error]: Error occurred Task validation failed: status: `In Progress` is not a valid enum value for path `status`.
+ValidationError: Task validation failed: status: `In Progress` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:22:41:2241 [error]: ValidationError: status: `In Progress` is not a valid enum value for path `status`.
+07-Jan-2025 12:24:43:2443 [error]: Error occurred Task validation failed: status: `not-started` is not a valid enum value for path `status`.
+ValidationError: Task validation failed: status: `not-started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:24:43:2443 [error]: ValidationError: status: `not-started` is not a valid enum value for path `status`.
+07-Jan-2025 12:25:55:2555 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:25:55:2555 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:28:47:2847 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:28:47:2847 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:29:28:2928 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:29:28:2928 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:32:10:3210 [error]: Error occurred Task validation failed: description: Description must be at least 3 characters.
+ValidationError: Task validation failed: description: Description must be at least 3 characters.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:32:10:3210 [error]: ValidationError: description: Description must be at least 3 characters.
+07-Jan-2025 12:32:51:3251 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:32:51:3251 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:35:38:3538 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:35:38:3538 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:40:55:4055 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:40:55:4055 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:42:14:4214 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:42:14:4214 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:43:14:4314 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:43:14:4314 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:44:11:4411 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:44:11:4411 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:45:33:4533 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:45:33:4533 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:49:35:4935 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:49:35:4935 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:51:47:5147 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:51:47:5147 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 12:52:57:5257 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 12:52:57:5257 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 13:04:11:411 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 13:04:11:411 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 13:25:03:253 [error]: Error occurred Cannot populate path `developer` because it is not in your schema. Set the `strictPopulate` option to false to override.
+StrictPopulateError: Cannot populate path `developer` because it is not in your schema. Set the `strictPopulate` option to false to override.
+    at getModelsMapForPopulate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:50:12)
+    at populate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4394:21)
+    at _populate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4354:5)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4326:5
+    at new Promise (<anonymous>)
+    at Function.populate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4325:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2320:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:11)
+    at async getTasks (file:///C:/laragon/www/PMS/server/controller/taskController.js:55:17)
+07-Jan-2025 13:25:03:253 [error]: StrictPopulateError: Cannot populate path `developer` because it is not in your schema. Set the `strictPopulate` option to false to override.
+07-Jan-2025 13:25:41:2541 [error]: Error occurred Cannot populate path `project_manager` because it is not in your schema. Set the `strictPopulate` option to false to override.
+StrictPopulateError: Cannot populate path `project_manager` because it is not in your schema. Set the `strictPopulate` option to false to override.
+    at getModelsMapForPopulate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:50:12)
+    at populate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4394:21)
+    at _populate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4354:5)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4326:5
+    at new Promise (<anonymous>)
+    at Function.populate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4325:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2320:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:11)
+    at async getTasks (file:///C:/laragon/www/PMS/server/controller/taskController.js:55:17)
+07-Jan-2025 13:25:41:2541 [error]: StrictPopulateError: Cannot populate path `project_manager` because it is not in your schema. Set the `strictPopulate` option to false to override.
+07-Jan-2025 13:26:26:2626 [error]: Error occurred Schema hasn't been registered for model "Comment".
+Use mongoose.model(name, schema)
+MissingSchemaError: Schema hasn't been registered for model "Comment".
+Use mongoose.model(name, schema)
+    at Connection.model (C:\laragon\www\PMS\server\node_modules\mongoose\lib\connection.js:1136:13)
+    at _getModelFromConn (C:\laragon\www\PMS\server\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:601:15)
+    at addModelNamesToMap (C:\laragon\www\PMS\server\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:528:17)
+    at getModelsMapForPopulate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:209:7)
+    at populate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4394:21)
+    at _populate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4354:5)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4326:5
+    at new Promise (<anonymous>)
+    at Function.populate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4325:10)
+    at model.Query._find (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2320:20)
+07-Jan-2025 13:26:26:2626 [error]: MissingSchemaError: Schema hasn't been registered for model "Comment".
+Use mongoose.model(name, schema)
+07-Jan-2025 13:46:40:4640 [error]: Error occurred Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Task"
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Task"
+    at ObjectId.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\objectid.js:250:11)
+    at SchemaType.applySetters (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1219:12)
+    at SchemaType.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1633:15)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:389:32)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._findOneAndDelete (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:3519:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async deleteTask (file:///C:/laragon/www/PMS/server/controller/taskController.js:90:3)
+07-Jan-2025 13:46:40:4640 [error]: CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Task"
+07-Jan-2025 13:48:21:4821 [error]: Error occurred Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Task"
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Task"
+    at ObjectId.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\objectid.js:250:11)
+    at SchemaType.applySetters (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1219:12)
+    at SchemaType.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1633:15)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:389:32)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._findOneAndDelete (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:3519:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async deleteTask (file:///C:/laragon/www/PMS/server/controller/taskController.js:90:3)
+07-Jan-2025 13:48:21:4821 [error]: CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Task"
+07-Jan-2025 15:39:15:3915 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 15:39:15:3915 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 15:40:48:4048 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+07-Jan-2025 15:40:48:4048 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+07-Jan-2025 17:49:26:4926 [error]: unhandledRejection: data and salt arguments required
+Error: data and salt arguments required
+    at Object.hashSync (C:\laragon\www\PMS\server\node_modules\bcrypt\bcrypt.js:91:15)
+    at addUser (file:///C:/laragon/www/PMS/server/controller/userController.js:91:33)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:280:10)
+    at Function.handle (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:175:3)
+Error: data and salt arguments required
+    at Object.hashSync (C:\laragon\www\PMS\server\node_modules\bcrypt\bcrypt.js:91:15)
+    at addUser (file:///C:/laragon/www/PMS/server/controller/userController.js:91:33)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:280:10)
+    at Function.handle (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:175:3)
+07-Jan-2025 18:40:55:4055 [error]: Error occurred ENOENT: no such file or directory, open 'C:\laragon\www\PMS\server\uploads\1736257255917-reuben-mansell-nwOip8AOZz0-unsplash.jpg'
+Error: ENOENT: no such file or directory, open 'C:\laragon\www\PMS\server\uploads\1736257255917-reuben-mansell-nwOip8AOZz0-unsplash.jpg'
+07-Jan-2025 18:40:55:4055 [error]: Error: ENOENT: no such file or directory, open 'C:\laragon\www\PMS\server\uploads\1736257255917-reuben-mansell-nwOip8AOZz0-unsplash.jpg'
+07-Jan-2025 18:52:10:5210 [error]: Error occurred Unexpected field
+MulterError: Unexpected field
+    at wrappedFileFilter (C:\laragon\www\PMS\server\node_modules\multer\index.js:40:19)
+    at Multipart.<anonymous> (C:\laragon\www\PMS\server\node_modules\multer\lib\make-middleware.js:107:7)
+    at Multipart.emit (node:events:518:28)
+    at HeaderParser.cb (C:\laragon\www\PMS\server\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\laragon\www\PMS\server\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\laragon\www\PMS\server\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\laragon\www\PMS\server\node_modules\streamsearch\lib\sbmh.js:248:10)
+    at SBMH.push (C:\laragon\www\PMS\server\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\laragon\www\PMS\server\node_modules\busboy\lib\types\multipart.js:567:19)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+07-Jan-2025 18:52:10:5210 [error]: MulterError: Unexpected field
+07-Jan-2025 19:02:35:235 [error]: Error occurred Unexpected field
+MulterError: Unexpected field
+    at wrappedFileFilter (C:\laragon\www\PMS\server\node_modules\multer\index.js:40:19)
+    at Multipart.<anonymous> (C:\laragon\www\PMS\server\node_modules\multer\lib\make-middleware.js:107:7)
+    at Multipart.emit (node:events:518:28)
+    at HeaderParser.cb (C:\laragon\www\PMS\server\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\laragon\www\PMS\server\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\laragon\www\PMS\server\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\laragon\www\PMS\server\node_modules\streamsearch\lib\sbmh.js:248:10)
+    at SBMH.push (C:\laragon\www\PMS\server\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\laragon\www\PMS\server\node_modules\busboy\lib\types\multipart.js:567:19)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+07-Jan-2025 19:02:35:235 [error]: MulterError: Unexpected field
+07-Jan-2025 19:03:54:354 [error]: unhandledRejection: E11000 duplicate key error collection: PMS.users index: email_1 dup key: { email: "amar@gmail.com" }
+MongoServerError: E11000 duplicate key error collection: PMS.users index: email_1 dup key: { email: "amar@gmail.com" }
+    at C:\laragon\www\PMS\server\node_modules\mongodb\lib\operations\insert.js:50:33
+    at C:\laragon\www\PMS\server\node_modules\mongodb\lib\operations\command.js:84:64
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+MongoServerError: E11000 duplicate key error collection: PMS.users index: email_1 dup key: { email: "amar@gmail.com" }
+    at C:\laragon\www\PMS\server\node_modules\mongodb\lib\operations\insert.js:50:33
+    at C:\laragon\www\PMS\server\node_modules\mongodb\lib\operations\command.js:84:64
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+07-Jan-2025 21:55:57:5557 [error]: unhandledRejection: Cast to ObjectId failed for value "{ id: 'undefined' }" (type Object) at path "_id" for model "User"
+CastError: Cast to ObjectId failed for value "{ id: 'undefined' }" (type Object) at path "_id" for model "User"
+    at ObjectId.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\objectid.js:250:11)
+    at SchemaType.applySetters (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1219:12)
+    at SchemaType.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1633:15)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:318:34)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._findOneAndUpdate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:3319:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async updateUser (file:///C:/laragon/www/PMS/server/controller/userController.js:101:18)
+CastError: Cast to ObjectId failed for value "{ id: 'undefined' }" (type Object) at path "_id" for model "User"
+    at ObjectId.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\objectid.js:250:11)
+    at SchemaType.applySetters (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1219:12)
+    at SchemaType.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1633:15)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:318:34)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+    at model.Query._findOneAndUpdate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:3319:8)
+    at model.Query.exec (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async updateUser (file:///C:/laragon/www/PMS/server/controller/userController.js:101:18)
+08-Jan-2025 12:15:00:150 [error]: unhandledRejection: User validation failed: address: Address is required., phone: Phone number is required., jobTitle: Job title is required.
+ValidationError: User validation failed: address: Address is required., phone: Phone number is required., jobTitle: Job title is required.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+ValidationError: User validation failed: address: Address is required., phone: Phone number is required., jobTitle: Job title is required.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+08-Jan-2025 12:17:27:1727 [error]: unhandledRejection: User validation failed: address: Address is required., phone: Phone number is required., jobTitle: Job title is required.
+ValidationError: User validation failed: address: Address is required., phone: Phone number is required., jobTitle: Job title is required.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+ValidationError: User validation failed: address: Address is required., phone: Phone number is required., jobTitle: Job title is required.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+08-Jan-2025 12:21:35:2135 [error]: unhandledRejection: phone is not defined
+ReferenceError: phone is not defined
+    at addUser (file:///C:/laragon/www/PMS/server/controller/userController.js:87:5)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at done (C:\laragon\www\PMS\server\node_modules\multer\lib\make-middleware.js:45:7)
+    at indicateDone (C:\laragon\www\PMS\server\node_modules\multer\lib\make-middleware.js:49:68)
+    at C:\laragon\www\PMS\server\node_modules\multer\lib\make-middleware.js:155:11
+    at WriteStream.<anonymous> (C:\laragon\www\PMS\server\node_modules\multer\storage\disk.js:43:9)
+    at WriteStream.emit (node:events:530:35)
+    at finish (node:internal/streams/writable:955:10)
+    at node:internal/streams/writable:936:13
+ReferenceError: phone is not defined
+    at addUser (file:///C:/laragon/www/PMS/server/controller/userController.js:87:5)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at done (C:\laragon\www\PMS\server\node_modules\multer\lib\make-middleware.js:45:7)
+    at indicateDone (C:\laragon\www\PMS\server\node_modules\multer\lib\make-middleware.js:49:68)
+    at C:\laragon\www\PMS\server\node_modules\multer\lib\make-middleware.js:155:11
+    at WriteStream.<anonymous> (C:\laragon\www\PMS\server\node_modules\multer\storage\disk.js:43:9)
+    at WriteStream.emit (node:events:530:35)
+    at finish (node:internal/streams/writable:955:10)
+    at node:internal/streams/writable:936:13
+08-Jan-2025 12:23:41:2341 [error]: Error occurred phone is not defined
+ReferenceError: phone is not defined
+    at addUser (file:///C:/laragon/www/PMS/server/controller/userController.js:87:5)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at done (C:\laragon\www\PMS\server\node_modules\multer\lib\make-middleware.js:45:7)
+    at indicateDone (C:\laragon\www\PMS\server\node_modules\multer\lib\make-middleware.js:49:68)
+    at C:\laragon\www\PMS\server\node_modules\multer\lib\make-middleware.js:155:11
+    at WriteStream.<anonymous> (C:\laragon\www\PMS\server\node_modules\multer\storage\disk.js:43:9)
+    at WriteStream.emit (node:events:530:35)
+    at finish (node:internal/streams/writable:955:10)
+08-Jan-2025 12:23:41:2341 [error]: ReferenceError: phone is not defined
+08-Jan-2025 17:41:06:416 [error]: Error occurred User validation failed: address: Address is required., phone: Phone number is required., jobTitle: Job title is required.
+ValidationError: User validation failed: address: Address is required., phone: Phone number is required., jobTitle: Job title is required.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+08-Jan-2025 17:41:06:416 [error]: ValidationError: address: Address is required., phone: Phone number is required., jobTitle: Job title is required.
+09-Jan-2025 10:59:26:5926 [error]: Error occurred Class constructor ObjectId cannot be invoked without 'new'
+TypeError: Class constructor ObjectId cannot be invoked without 'new'
+    at getTasks (file:///C:/laragon/www/PMS/server/controller/taskController.js:52:44)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at param (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:365:14)
+    at param (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:376:14)
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:421:3)
+09-Jan-2025 10:59:26:5926 [error]: TypeError: Class constructor ObjectId cannot be invoked without 'new'
+09-Jan-2025 10:59:27:5927 [error]: Error occurred Class constructor ObjectId cannot be invoked without 'new'
+TypeError: Class constructor ObjectId cannot be invoked without 'new'
+    at getTasks (file:///C:/laragon/www/PMS/server/controller/taskController.js:52:44)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at param (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:365:14)
+    at param (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:376:14)
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:421:3)
+09-Jan-2025 10:59:27:5927 [error]: TypeError: Class constructor ObjectId cannot be invoked without 'new'
+09-Jan-2025 11:01:47:147 [error]: Error occurred Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `Not Started` is not a valid enum value for path `status`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3012:17
+    at C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+09-Jan-2025 11:01:47:147 [error]: ValidationError: status: `Not Started` is not a valid enum value for path `status`.
+09-Jan-2025 13:36:41:3641 [error]: Error occurred Cannot read properties of undefined (reading '_id')
+TypeError: Cannot read properties of undefined (reading '_id')
+    at createComment (file:///C:/laragon/www/PMS/server/controller/commentController.js:5:27)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:280:10)
+    at Function.handle (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:175:3)
+09-Jan-2025 13:36:41:3641 [error]: TypeError: Cannot read properties of undefined (reading '_id')
+09-Jan-2025 13:39:16:3916 [error]: Error occurred Cannot read properties of undefined (reading '_id')
+TypeError: Cannot read properties of undefined (reading '_id')
+    at createComment (file:///C:/laragon/www/PMS/server/controller/commentController.js:5:27)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:280:10)
+    at Function.handle (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:175:3)
+09-Jan-2025 13:39:16:3916 [error]: TypeError: Cannot read properties of undefined (reading '_id')
+09-Jan-2025 13:40:03:403 [error]: Error occurred Cannot read properties of undefined (reading '_id')
+TypeError: Cannot read properties of undefined (reading '_id')
+    at createComment (file:///C:/laragon/www/PMS/server/controller/commentController.js:5:27)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:280:10)
+    at Function.handle (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:175:3)
+09-Jan-2025 13:40:03:403 [error]: TypeError: Cannot read properties of undefined (reading '_id')
+09-Jan-2025 13:41:38:4138 [error]: Error occurred Cannot read properties of undefined (reading '_id')
+TypeError: Cannot read properties of undefined (reading '_id')
+    at createComment (file:///C:/laragon/www/PMS/server/controller/commentController.js:6:27)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:280:10)
+    at Function.handle (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:175:3)
+09-Jan-2025 13:41:38:4138 [error]: TypeError: Cannot read properties of undefined (reading '_id')
+09-Jan-2025 16:18:15:1815 [error]: Error occurred Cannot read properties of undefined (reading '_id')
+TypeError: Cannot read properties of undefined (reading '_id')
+    at getCurrentUser (file:///C:/laragon/www/PMS/server/controller/userController.js:132:45)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:280:10)
+    at Function.handle (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:175:3)
+09-Jan-2025 16:18:15:1815 [error]: TypeError: Cannot read properties of undefined (reading '_id')
+09-Jan-2025 16:19:32:1932 [error]: Error occurred Cannot read properties of undefined (reading '_id')
+TypeError: Cannot read properties of undefined (reading '_id')
+    at getCurrentUser (file:///C:/laragon/www/PMS/server/controller/userController.js:132:45)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:280:10)
+    at Function.handle (C:\laragon\www\PMS\server\node_modules\express\lib\router\index.js:175:3)
+09-Jan-2025 16:19:32:1932 [error]: TypeError: Cannot read properties of undefined (reading '_id')
+09-Jan-2025 16:50:28:5028 [error]: Error occurred Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+    at new ObjectId (C:\laragon\www\PMS\server\node_modules\bson\lib\bson.cjs:2055:23)
+    at getTasks (file:///C:/laragon/www/PMS/server/controller/taskController.js:49:29)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at auth (file:///C:/laragon/www/PMS/server/middleware/auth.js:23:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+09-Jan-2025 16:50:28:5028 [error]: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+09-Jan-2025 16:50:28:5028 [error]: Error occurred Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+    at new ObjectId (C:\laragon\www\PMS\server\node_modules\bson\lib\bson.cjs:2055:23)
+    at getTasks (file:///C:/laragon/www/PMS/server/controller/taskController.js:49:29)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at auth (file:///C:/laragon/www/PMS/server/middleware/auth.js:23:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+09-Jan-2025 16:50:28:5028 [error]: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+09-Jan-2025 16:50:50:5050 [error]: Error occurred Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+    at new ObjectId (C:\laragon\www\PMS\server\node_modules\bson\lib\bson.cjs:2055:23)
+    at getTasks (file:///C:/laragon/www/PMS/server/controller/taskController.js:49:29)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+    at auth (file:///C:/laragon/www/PMS/server/middleware/auth.js:23:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+09-Jan-2025 16:50:50:5050 [error]: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+10-Jan-2025 16:14:06:146 [error]: Error occurred User validation failed: isActive: Cast to Boolean failed for value "undefined" (type string) at path "isActive" because of "CastError", role: `senior_developer` is not a valid enum value for path `role`.
+ValidationError: User validation failed: isActive: Cast to Boolean failed for value "undefined" (type string) at path "isActive" because of "CastError", role: `senior_developer` is not a valid enum value for path `role`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at model.$set (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:1464:12)
+    at model.$set (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:1119:16)
+    at model.Document (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:165:12)
+    at model.Model (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:123:12)
+    at new model (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4758:15)
+    at addUser (file:///C:/laragon/www/PMS/server/controller/userController.js:80:16)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+10-Jan-2025 16:14:06:146 [error]: ValidationError: isActive: Cast to Boolean failed for value "undefined" (type string) at path "isActive" because of "CastError", role: `senior_developer` is not a valid enum value for path `role`.
+10-Jan-2025 16:15:43:1543 [error]: Error occurred User validation failed: isActive: Cast to Boolean failed for value "undefined" (type string) at path "isActive" because of "CastError", role: `senior_developer` is not a valid enum value for path `role`.
+ValidationError: User validation failed: isActive: Cast to Boolean failed for value "undefined" (type string) at path "isActive" because of "CastError", role: `senior_developer` is not a valid enum value for path `role`.
+    at Document.invalidate (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:3219:32)
+    at model.$set (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:1464:12)
+    at model.$set (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:1119:16)
+    at model.Document (C:\laragon\www\PMS\server\node_modules\mongoose\lib\document.js:165:12)
+    at model.Model (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:123:12)
+    at new model (C:\laragon\www\PMS\server\node_modules\mongoose\lib\model.js:4758:15)
+    at addUser (file:///C:/laragon/www/PMS/server/controller/userController.js:80:16)
+    at file:///C:/laragon/www/PMS/server/utils/asyncHandler.js:3:21
+    at Layer.handle [as handle_request] (C:\laragon\www\PMS\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\PMS\server\node_modules\express\lib\router\route.js:149:13)
+10-Jan-2025 16:15:43:1543 [error]: ValidationError: isActive: Cast to Boolean failed for value "undefined" (type string) at path "isActive" because of "CastError", role: `senior_developer` is not a valid enum value for path `role`.
+20-Jan-2025 12:42:50:4250 [error]: Error occurred User is not defined
+ReferenceError: User is not defined
+    at dashboardData (file:///C:/laragon/www/PMS/server/controller/dashboardController.js:10:22)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+20-Jan-2025 12:42:50:4250 [error]: ReferenceError: User is not defined
+20-Jan-2025 12:42:50:4250 [error]: Error occurred User is not defined
+ReferenceError: User is not defined
+    at dashboardData (file:///C:/laragon/www/PMS/server/controller/dashboardController.js:10:22)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+20-Jan-2025 12:42:50:4250 [error]: ReferenceError: User is not defined
+20-Jan-2025 12:43:13:4313 [error]: Error occurred User is not defined
+ReferenceError: User is not defined
+    at dashboardData (file:///C:/laragon/www/PMS/server/controller/dashboardController.js:10:22)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+20-Jan-2025 12:43:13:4313 [error]: ReferenceError: User is not defined
+20-Jan-2025 12:43:13:4313 [error]: Error occurred User is not defined
+ReferenceError: User is not defined
+    at dashboardData (file:///C:/laragon/www/PMS/server/controller/dashboardController.js:10:22)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+20-Jan-2025 12:43:13:4313 [error]: ReferenceError: User is not defined
+20-Jan-2025 17:06:04:64 [error]: Error occurred Cast to ObjectId failed for value "6781019e4e50cbbca683f973,677e28787d5157bbf80fbd16" (type string) at path "team" for model "Project"
+CastError: Cast to ObjectId failed for value "6781019e4e50cbbca683f973,677e28787d5157bbf80fbd16" (type string) at path "team" for model "Project"
+    at ObjectId.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\objectid.js:250:11)
+    at SchemaType.applySetters (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1219:12)
+    at SchemaType.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1633:15)
+    at SchemaArray._castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:542:29)
+    at SchemaArray.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:574:17)
+    at SchemaArray.handle$in (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1589:18)
+    at SchemaArray.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:572:20)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+20-Jan-2025 17:06:04:64 [error]: CastError: Cast to ObjectId failed for value "6781019e4e50cbbca683f973,677e28787d5157bbf80fbd16" (type string) at path "team" for model "Project"
+20-Jan-2025 17:06:08:68 [error]: Error occurred Cast to ObjectId failed for value "6781019e4e50cbbca683f973,677e28787d5157bbf80fbd16,677d335bf6c1e7396c55604e" (type string) at path "team" for model "Project"
+CastError: Cast to ObjectId failed for value "6781019e4e50cbbca683f973,677e28787d5157bbf80fbd16,677d335bf6c1e7396c55604e" (type string) at path "team" for model "Project"
+    at ObjectId.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\objectid.js:250:11)
+    at SchemaType.applySetters (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1219:12)
+    at SchemaType.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1633:15)
+    at SchemaArray._castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:542:29)
+    at SchemaArray.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:574:17)
+    at SchemaArray.handle$in (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1589:18)
+    at SchemaArray.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:572:20)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+20-Jan-2025 17:06:08:68 [error]: CastError: Cast to ObjectId failed for value "6781019e4e50cbbca683f973,677e28787d5157bbf80fbd16,677d335bf6c1e7396c55604e" (type string) at path "team" for model "Project"
+20-Jan-2025 17:06:32:632 [error]: Error occurred Cast to ObjectId failed for value "6781019e4e50cbbca683f973,677e28787d5157bbf80fbd16" (type string) at path "team" for model "Project"
+CastError: Cast to ObjectId failed for value "6781019e4e50cbbca683f973,677e28787d5157bbf80fbd16" (type string) at path "team" for model "Project"
+    at ObjectId.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\objectid.js:250:11)
+    at SchemaType.applySetters (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1219:12)
+    at SchemaType.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1633:15)
+    at SchemaArray._castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:542:29)
+    at SchemaArray.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:574:17)
+    at SchemaArray.handle$in (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1589:18)
+    at SchemaArray.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:572:20)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+20-Jan-2025 17:06:32:632 [error]: CastError: Cast to ObjectId failed for value "6781019e4e50cbbca683f973,677e28787d5157bbf80fbd16" (type string) at path "team" for model "Project"
+20-Jan-2025 17:07:39:739 [error]: Error occurred Cast to ObjectId failed for value "677d34ebf51329d38d02a9e0,677e28787d5157bbf80fbd16" (type string) at path "team" for model "Project"
+CastError: Cast to ObjectId failed for value "677d34ebf51329d38d02a9e0,677e28787d5157bbf80fbd16" (type string) at path "team" for model "Project"
+    at ObjectId.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\objectid.js:250:11)
+    at SchemaType.applySetters (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1219:12)
+    at SchemaType.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1633:15)
+    at SchemaArray._castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:542:29)
+    at SchemaArray.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:574:17)
+    at SchemaArray.handle$in (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1589:18)
+    at SchemaArray.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:572:20)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+20-Jan-2025 17:07:39:739 [error]: CastError: Cast to ObjectId failed for value "677d34ebf51329d38d02a9e0,677e28787d5157bbf80fbd16" (type string) at path "team" for model "Project"
+20-Jan-2025 17:08:20:820 [error]: Error occurred Cast to ObjectId failed for value "677fcb03e7c1ec2667c6fb12,677e28787d5157bbf80fbd16" (type string) at path "team" for model "Project"
+CastError: Cast to ObjectId failed for value "677fcb03e7c1ec2667c6fb12,677e28787d5157bbf80fbd16" (type string) at path "team" for model "Project"
+    at ObjectId.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\objectid.js:250:11)
+    at SchemaType.applySetters (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1219:12)
+    at SchemaType.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1633:15)
+    at SchemaArray._castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:542:29)
+    at SchemaArray.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:574:17)
+    at SchemaArray.handle$in (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1589:18)
+    at SchemaArray.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:572:20)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+20-Jan-2025 17:08:20:820 [error]: CastError: Cast to ObjectId failed for value "677fcb03e7c1ec2667c6fb12,677e28787d5157bbf80fbd16" (type string) at path "team" for model "Project"
+20-Jan-2025 17:08:53:853 [error]: Error occurred Cast to ObjectId failed for value "677e28787d5157bbf80fbd16,677fcb03e7c1ec2667c6fb12" (type string) at path "team" for model "Project"
+CastError: Cast to ObjectId failed for value "677e28787d5157bbf80fbd16,677fcb03e7c1ec2667c6fb12" (type string) at path "team" for model "Project"
+    at ObjectId.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\objectid.js:250:11)
+    at SchemaType.applySetters (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1219:12)
+    at SchemaType.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1633:15)
+    at SchemaArray._castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:542:29)
+    at SchemaArray.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:574:17)
+    at SchemaArray.handle$in (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schematype.js:1589:18)
+    at SchemaArray.castForQuery (C:\laragon\www\PMS\server\node_modules\mongoose\lib\schema\array.js:572:20)
+    at cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\cast.js:366:39)
+    at Query.cast (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:4927:12)
+    at Query._castConditions (C:\laragon\www\PMS\server\node_modules\mongoose\lib\query.js:2237:10)
+20-Jan-2025 17:08:53:853 [error]: CastError: Cast to ObjectId failed for value "677e28787d5157bbf80fbd16,677fcb03e7c1ec2667c6fb12" (type string) at path "team" for model "Project"
+15-Oct-2025 18:36:03:363 [error]: Error retrieving current user:
+15-Oct-2025 18:37:28:3728 [error]: Error retrieving current user:
+15-Oct-2025 18:37:47:3747 [error]: Error retrieving current user:
+16-Oct-2025 12:43:44:4344 [error]: Error occurred Project validation failed: status: `in_progress` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `in_progress` is not a valid enum value for path `status`.
+    at Document.invalidate (D:\my-turborepo\node_modules\mongoose\lib\document.js:3219:32)
+    at D:\my-turborepo\node_modules\mongoose\lib\document.js:3012:17
+    at D:\my-turborepo\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+16-Oct-2025 12:56:22:5622 [error]: Error occurred Project validation failed: status: `in_progress` is not a valid enum value for path `status`.
+ValidationError: Project validation failed: status: `in_progress` is not a valid enum value for path `status`.
+    at Document.invalidate (D:\my-turborepo\node_modules\mongoose\lib\document.js:3219:32)
+    at D:\my-turborepo\node_modules\mongoose\lib\document.js:3012:17
+    at D:\my-turborepo\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+16-Oct-2025 13:12:28:1228 [error]: Error occurred Task validation failed: project: A project is required., description: Description must be at least 3 characters.
+ValidationError: Task validation failed: project: A project is required., description: Description must be at least 3 characters.
+    at Document.invalidate (D:\my-turborepo\node_modules\mongoose\lib\document.js:3219:32)
+    at D:\my-turborepo\node_modules\mongoose\lib\document.js:3012:17
+    at D:\my-turborepo\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+16-Oct-2025 13:16:02:162 [error]: Error occurred Task validation failed: name: Task name must be at least 3 characters.
+ValidationError: Task validation failed: name: Task name must be at least 3 characters.
+    at Document.invalidate (D:\my-turborepo\node_modules\mongoose\lib\document.js:3219:32)
+    at D:\my-turborepo\node_modules\mongoose\lib\document.js:3012:17
+    at D:\my-turborepo\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+16-Oct-2025 13:20:23:2023 [error]: Error occurred Cannot populate path `assignedTo` because it is not in your schema. Set the `strictPopulate` option to false to override.
+StrictPopulateError: Cannot populate path `assignedTo` because it is not in your schema. Set the `strictPopulate` option to false to override.
+    at getModelsMapForPopulate (D:\my-turborepo\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:50:12)
+    at populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4394:21)
+    at _populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4354:5)
+    at D:\my-turborepo\node_modules\mongoose\lib\model.js:4326:5
+    at new Promise (<anonymous>)
+    at Function.populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4325:10)
+    at model.Query._find (D:\my-turborepo\node_modules\mongoose\lib\query.js:2320:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.Query.exec (D:\my-turborepo\node_modules\mongoose\lib\query.js:4447:11)
+    at async Module.getAllTasks (D:\my-turborepo\apps\server\services\taskService.ts:42:17)
+16-Oct-2025 13:20:23:2023 [error]: Error occurred Cannot populate path `assignedTo` because it is not in your schema. Set the `strictPopulate` option to false to override.
+StrictPopulateError: Cannot populate path `assignedTo` because it is not in your schema. Set the `strictPopulate` option to false to override.
+    at getModelsMapForPopulate (D:\my-turborepo\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:50:12)
+    at populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4394:21)
+    at _populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4354:5)
+    at D:\my-turborepo\node_modules\mongoose\lib\model.js:4326:5
+    at new Promise (<anonymous>)
+    at Function.populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4325:10)
+    at model.Query._find (D:\my-turborepo\node_modules\mongoose\lib\query.js:2320:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.Query.exec (D:\my-turborepo\node_modules\mongoose\lib\query.js:4447:11)
+    at async Module.getAllTasks (D:\my-turborepo\apps\server\services\taskService.ts:42:17)
+16-Oct-2025 13:20:51:2051 [error]: Error occurred Cannot populate path `assignedTo` because it is not in your schema. Set the `strictPopulate` option to false to override.
+StrictPopulateError: Cannot populate path `assignedTo` because it is not in your schema. Set the `strictPopulate` option to false to override.
+    at getModelsMapForPopulate (D:\my-turborepo\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:50:12)
+    at populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4394:21)
+    at _populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4354:5)
+    at D:\my-turborepo\node_modules\mongoose\lib\model.js:4326:5
+    at new Promise (<anonymous>)
+    at Function.populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4325:10)
+    at model.Query._find (D:\my-turborepo\node_modules\mongoose\lib\query.js:2320:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.Query.exec (D:\my-turborepo\node_modules\mongoose\lib\query.js:4447:11)
+    at async Module.getAllTasks (D:\my-turborepo\apps\server\services\taskService.ts:42:17)
+16-Oct-2025 13:20:51:2051 [error]: Error occurred Cannot populate path `assignedTo` because it is not in your schema. Set the `strictPopulate` option to false to override.
+StrictPopulateError: Cannot populate path `assignedTo` because it is not in your schema. Set the `strictPopulate` option to false to override.
+    at getModelsMapForPopulate (D:\my-turborepo\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:50:12)
+    at populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4394:21)
+    at _populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4354:5)
+    at D:\my-turborepo\node_modules\mongoose\lib\model.js:4326:5
+    at new Promise (<anonymous>)
+    at Function.populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4325:10)
+    at model.Query._find (D:\my-turborepo\node_modules\mongoose\lib\query.js:2320:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.Query.exec (D:\my-turborepo\node_modules\mongoose\lib\query.js:4447:11)
+    at async Module.getAllTasks (D:\my-turborepo\apps\server\services\taskService.ts:42:17)
+16-Oct-2025 13:47:52:4752 [error]: Error occurred Task not found
+Error: Task not found
+    at Module.getTask (D:\my-turborepo\apps\server\services\taskService.ts:33:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getTask (D:\my-turborepo\apps\server\controller\taskController.ts:34:18)
+16-Oct-2025 13:47:52:4752 [error]: Error occurred Task not found
+Error: Task not found
+    at Module.getTask (D:\my-turborepo\apps\server\services\taskService.ts:33:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getTask (D:\my-turborepo\apps\server\controller\taskController.ts:34:18)
+16-Oct-2025 13:48:12:4812 [error]: Error occurred Task not found
+Error: Task not found
+    at Module.getTask (D:\my-turborepo\apps\server\services\taskService.ts:33:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getTask (D:\my-turborepo\apps\server\controller\taskController.ts:34:18)
+16-Oct-2025 13:48:12:4812 [error]: Error occurred Task not found
+Error: Task not found
+    at Module.getTask (D:\my-turborepo\apps\server\services\taskService.ts:33:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getTask (D:\my-turborepo\apps\server\controller\taskController.ts:34:18)
+16-Oct-2025 17:11:48:1148 [error]: Error occurred E11000 duplicate key error collection: pms.users index: email_1 dup key: { email: "admin@example.com" }
+MongoServerError: E11000 duplicate key error collection: pms.users index: email_1 dup key: { email: "admin@example.com" }
+    at <anonymous> (D:\my-turborepo\node_modules\mongodb\src\operations\insert.ts:85:25)
+    at <anonymous> (D:\my-turborepo\node_modules\mongodb\src\operations\command.ts:173:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+16-Oct-2025 17:15:43:1543 [error]: Error occurred User validation failed: isActive: Cast to Boolean failed for value "undefined" (type string) at path "isActive" because of "CastError"
+ValidationError: User validation failed: isActive: Cast to Boolean failed for value "undefined" (type string) at path "isActive" because of "CastError"
+    at Document.invalidate (D:\my-turborepo\node_modules\mongoose\lib\document.js:3219:32)
+    at model.$set (D:\my-turborepo\node_modules\mongoose\lib\document.js:1464:12)
+    at model.$set (D:\my-turborepo\node_modules\mongoose\lib\document.js:1119:16)
+    at model.Document (D:\my-turborepo\node_modules\mongoose\lib\document.js:165:12)
+    at model.Model (D:\my-turborepo\node_modules\mongoose\lib\model.js:123:12)
+    at new model (D:\my-turborepo\node_modules\mongoose\lib\model.js:4758:15)
+    at Module.createUser (D:\my-turborepo\apps\server\services\userService.ts:92:16)
+    at async addUser (D:\my-turborepo\apps\server\controller\userController.ts:57:18)
+16-Oct-2025 17:29:19:2919 [error]: Error occurred Validation failed: status: `In Progress` is not a valid enum value for path `status`.
+ValidationError: Validation failed: status: `In Progress` is not a valid enum value for path `status`.
+    at _done (D:\my-turborepo\node_modules\mongoose\lib\helpers\updateValidators.js:228:19)
+    at D:\my-turborepo\node_modules\mongoose\lib\helpers\updateValidators.js:204:11
+    at schemaPath.doValidate.updateValidator (D:\my-turborepo\node_modules\mongoose\lib\helpers\updateValidators.js:162:13)
+    at D:\my-turborepo\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+17-Oct-2025 15:55:37:5537 [error]: Error occurred Task validation failed: assignedTo: A task must be assigned to someone., timeLogs.0.hours: Hours must be at least 0.1
+ValidationError: Task validation failed: assignedTo: A task must be assigned to someone., timeLogs.0.hours: Hours must be at least 0.1
+    at Document.invalidate (D:\my-turborepo\node_modules\mongoose\lib\document.js:3219:32)
+    at D:\my-turborepo\node_modules\mongoose\lib\document.js:3012:17
+    at D:\my-turborepo\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+17-Oct-2025 15:55:45:5545 [error]: Error occurred Task validation failed: assignedTo: A task must be assigned to someone., timeLogs.0.hours: Hours must be at least 0.1
+ValidationError: Task validation failed: assignedTo: A task must be assigned to someone., timeLogs.0.hours: Hours must be at least 0.1
+    at Document.invalidate (D:\my-turborepo\node_modules\mongoose\lib\document.js:3219:32)
+    at D:\my-turborepo\node_modules\mongoose\lib\document.js:3012:17
+    at D:\my-turborepo\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+17-Oct-2025 16:08:10:810 [error]: Error occurred Task validation failed: assignedTo: A task must be assigned to someone.
+ValidationError: Task validation failed: assignedTo: A task must be assigned to someone.
+    at Document.invalidate (D:\my-turborepo\node_modules\mongoose\lib\document.js:3219:32)
+    at D:\my-turborepo\node_modules\mongoose\lib\document.js:3012:17
+    at D:\my-turborepo\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+21-Oct-2025 12:41:59:4159 [error]: Error occurred Cannot populate path `author` because it is not in your schema. Set the `strictPopulate` option to false to override.
+StrictPopulateError: Cannot populate path `author` because it is not in your schema. Set the `strictPopulate` option to false to override.
+    at getModelsMapForPopulate (D:\my-turborepo\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:50:12)
+    at populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4394:21)
+    at _populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4354:5)
+    at D:\my-turborepo\node_modules\mongoose\lib\model.js:4326:5
+    at new Promise (<anonymous>)
+    at Function.populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4325:10)
+    at model.Query._find (D:\my-turborepo\node_modules\mongoose\lib\query.js:2320:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.Query.exec (D:\my-turborepo\node_modules\mongoose\lib\query.js:4447:11)
+    at async Module.getComments (D:\my-turborepo\apps\server\services\commentService.ts:17:20)
+21-Oct-2025 12:42:28:4228 [error]: Error occurred Cannot populate path `author` because it is not in your schema. Set the `strictPopulate` option to false to override.
+StrictPopulateError: Cannot populate path `author` because it is not in your schema. Set the `strictPopulate` option to false to override.
+    at getModelsMapForPopulate (D:\my-turborepo\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:50:12)
+    at populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4394:21)
+    at _populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4354:5)
+    at D:\my-turborepo\node_modules\mongoose\lib\model.js:4326:5
+    at new Promise (<anonymous>)
+    at Function.populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4325:10)
+    at model.Query._find (D:\my-turborepo\node_modules\mongoose\lib\query.js:2320:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.Query.exec (D:\my-turborepo\node_modules\mongoose\lib\query.js:4447:11)
+    at async Module.getComments (D:\my-turborepo\apps\server\services\commentService.ts:17:20)
+21-Oct-2025 12:42:39:4239 [error]: Error occurred Cannot populate path `author` because it is not in your schema. Set the `strictPopulate` option to false to override.
+StrictPopulateError: Cannot populate path `author` because it is not in your schema. Set the `strictPopulate` option to false to override.
+    at getModelsMapForPopulate (D:\my-turborepo\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:50:12)
+    at populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4394:21)
+    at _populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4354:5)
+    at D:\my-turborepo\node_modules\mongoose\lib\model.js:4326:5
+    at new Promise (<anonymous>)
+    at Function.populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4325:10)
+    at model.Query._find (D:\my-turborepo\node_modules\mongoose\lib\query.js:2320:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.Query.exec (D:\my-turborepo\node_modules\mongoose\lib\query.js:4447:11)
+    at async Module.getComments (D:\my-turborepo\apps\server\services\commentService.ts:17:20)
+21-Oct-2025 12:42:59:4259 [error]: Error occurred Cannot populate path `author` because it is not in your schema. Set the `strictPopulate` option to false to override.
+StrictPopulateError: Cannot populate path `author` because it is not in your schema. Set the `strictPopulate` option to false to override.
+    at getModelsMapForPopulate (D:\my-turborepo\node_modules\mongoose\lib\helpers\populate\getModelsMapForPopulate.js:50:12)
+    at populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4394:21)
+    at _populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4354:5)
+    at D:\my-turborepo\node_modules\mongoose\lib\model.js:4326:5
+    at new Promise (<anonymous>)
+    at Function.populate (D:\my-turborepo\node_modules\mongoose\lib\model.js:4325:10)
+    at model.Query._find (D:\my-turborepo\node_modules\mongoose\lib\query.js:2320:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.Query.exec (D:\my-turborepo\node_modules\mongoose\lib\query.js:4447:11)
+    at async Module.getComments (D:\my-turborepo\apps\server\services\commentService.ts:17:20)
+22-Oct-2025 18:51:08:518 [error]: Error occurred Comment validation failed: task: A task is required.
+ValidationError: Comment validation failed: task: A task is required.
+    at Document.invalidate (D:\my-turborepo\node_modules\mongoose\lib\document.js:3219:32)
+    at D:\my-turborepo\node_modules\mongoose\lib\document.js:3012:17
+    at D:\my-turborepo\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+22-Oct-2025 18:51:16:5116 [error]: Error occurred Comment validation failed: task: A task is required.
+ValidationError: Comment validation failed: task: A task is required.
+    at Document.invalidate (D:\my-turborepo\node_modules\mongoose\lib\document.js:3219:32)
+    at D:\my-turborepo\node_modules\mongoose\lib\document.js:3012:17
+    at D:\my-turborepo\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+22-Oct-2025 18:51:56:5156 [error]: Error occurred Comment validation failed: task: A task is required.
+ValidationError: Comment validation failed: task: A task is required.
+    at Document.invalidate (D:\my-turborepo\node_modules\mongoose\lib\document.js:3219:32)
+    at D:\my-turborepo\node_modules\mongoose\lib\document.js:3012:17
+    at D:\my-turborepo\node_modules\mongoose\lib\schematype.js:1368:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+24-Oct-2025 18:45:13:4513 [error]: Error occurred User not found
+Error: User not found
+    at Module.login (D:\my-turborepo\apps\server\services\userService.ts:33:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\my-turborepo\apps\server\controller\userController.ts:25:23)
+24-Oct-2025 18:47:05:475 [error]: Error occurred User not found
+Error: User not found
+    at Module.login (D:\my-turborepo\apps\server\services\userService.ts:33:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\my-turborepo\apps\server\controller\userController.ts:25:23)
+24-Oct-2025 18:50:08:508 [error]: Error occurred Invalid credentials
+Error: Invalid credentials
+    at Module.loginUser (D:\my-turborepo\apps\server\services\authService.ts:118:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\my-turborepo\apps\server\controller\userController.ts:30:30)
+24-Oct-2025 18:50:14:5014 [error]: Error occurred Invalid credentials
+Error: Invalid credentials
+    at Module.loginUser (D:\my-turborepo\apps\server\services\authService.ts:118:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\my-turborepo\apps\server\controller\userController.ts:30:30)
+24-Oct-2025 18:50:40:5040 [error]: Error occurred Invalid credentials
+Error: Invalid credentials
+    at Module.loginUser (D:\my-turborepo\apps\server\services\authService.ts:118:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\my-turborepo\apps\server\controller\userController.ts:30:30)
+24-Oct-2025 18:51:06:516 [error]: Error occurred Invalid credentials
+Error: Invalid credentials
+    at Module.loginUser (D:\my-turborepo\apps\server\services\authService.ts:118:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\my-turborepo\apps\server\controller\userController.ts:30:30)
+24-Oct-2025 18:54:03:543 [error]: Error occurred Invalid credentials
+Error: Invalid credentials
+    at Module.loginUser (D:\my-turborepo\apps\server\services\authService.ts:118:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\my-turborepo\apps\server\controller\userController.ts:30:30)
+24-Oct-2025 18:54:17:5417 [error]: Error occurred Invalid credentials
+Error: Invalid credentials
+    at Module.loginUser (D:\my-turborepo\apps\server\services\authService.ts:118:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\my-turborepo\apps\server\controller\userController.ts:30:30)
+24-Oct-2025 18:55:55:5555 [error]: Error occurred Invalid credentials
+Error: Invalid credentials
+    at Module.loginUser (D:\my-turborepo\apps\server\services\authService.ts:118:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\my-turborepo\apps\server\controller\userController.ts:30:30)
+24-Oct-2025 18:56:13:5613 [error]: Error occurred Invalid credentials
+Error: Invalid credentials
+    at Module.loginUser (D:\my-turborepo\apps\server\services\authService.ts:118:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\my-turborepo\apps\server\controller\userController.ts:30:30)
+27-Oct-2025 10:56:35:5635 [error]: Error occurred db already exists with different case already have: [PMS] trying to create [pms]
+MongoServerError: db already exists with different case already have: [PMS] trying to create [pms]
+    at <anonymous> (D:\my-turborepo\node_modules\mongodb\src\operations\insert.ts:85:25)
+    at <anonymous> (D:\my-turborepo\node_modules\mongodb\src\operations\command.ts:173:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+27-Oct-2025 11:28:19:2819 [error]: Auth error: jwt expired
+TokenExpiredError: jwt expired
+    at D:\my-turborepo\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:101:10)
+    at verifyAccessToken (D:\my-turborepo\apps\server\services\authService.ts:74:14)
+    at authenticate (D:\my-turborepo\apps\server\middleware\auth.ts:26:21)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\my-turborepo\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at D:\my-turborepo\node_modules\express\lib\router\index.js:284:15
+27-Oct-2025 11:28:19:2819 [error]: Auth error: jwt expired
+TokenExpiredError: jwt expired
+    at D:\my-turborepo\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:101:10)
+    at verifyAccessToken (D:\my-turborepo\apps\server\services\authService.ts:74:14)
+    at authenticate (D:\my-turborepo\apps\server\middleware\auth.ts:26:21)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\my-turborepo\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at D:\my-turborepo\node_modules\express\lib\router\index.js:284:15
+27-Oct-2025 11:45:23:4523 [error]: Auth error: jwt expired
+TokenExpiredError: jwt expired
+    at D:\my-turborepo\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:101:10)
+    at verifyAccessToken (D:\my-turborepo\apps\server\services\authService.ts:74:14)
+    at authenticate (D:\my-turborepo\apps\server\middleware\auth.ts:26:21)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\my-turborepo\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at D:\my-turborepo\node_modules\express\lib\router\index.js:284:15
+27-Oct-2025 12:01:15:115 [error]: Auth error: jwt expired
+TokenExpiredError: jwt expired
+    at D:\my-turborepo\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:101:10)
+    at verifyAccessToken (D:\my-turborepo\apps\server\services\authService.ts:74:14)
+    at authenticate (D:\my-turborepo\apps\server\middleware\auth.ts:26:21)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\my-turborepo\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at D:\my-turborepo\node_modules\express\lib\router\index.js:284:15
+27-Oct-2025 12:01:15:115 [error]: Auth error: jwt expired
+TokenExpiredError: jwt expired
+    at D:\my-turborepo\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:101:10)
+    at verifyAccessToken (D:\my-turborepo\apps\server\services\authService.ts:74:14)
+    at authenticate (D:\my-turborepo\apps\server\middleware\auth.ts:26:21)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\my-turborepo\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at D:\my-turborepo\node_modules\express\lib\router\index.js:284:15
+27-Oct-2025 12:37:25:3725 [error]: Auth error: jwt expired
+TokenExpiredError: jwt expired
+    at D:\my-turborepo\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:101:10)
+    at verifyAccessToken (D:\my-turborepo\apps\server\services\authService.ts:74:14)
+    at authenticate (D:\my-turborepo\apps\server\middleware\auth.ts:26:21)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\my-turborepo\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at D:\my-turborepo\node_modules\express\lib\router\index.js:284:15
+27-Oct-2025 12:37:25:3725 [error]: Auth error: jwt expired
+TokenExpiredError: jwt expired
+    at D:\my-turborepo\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:101:10)
+    at verifyAccessToken (D:\my-turborepo\apps\server\services\authService.ts:74:14)
+    at authenticate (D:\my-turborepo\apps\server\middleware\auth.ts:26:21)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\my-turborepo\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at D:\my-turborepo\node_modules\express\lib\router\index.js:284:15
+27-Oct-2025 12:39:24:3924 [error]: Error occurred Multipart: Boundary not found
+Error: Multipart: Boundary not found
+    at new Multipart (D:\my-turborepo\node_modules\busboy\lib\types\multipart.js:233:13)
+    at getInstance (D:\my-turborepo\node_modules\busboy\lib\index.js:33:12)
+    at module.exports (D:\my-turborepo\node_modules\busboy\lib\index.js:56:10)
+    at multerMiddleware (D:\my-turborepo\node_modules\multer\lib\make-middleware.js:28:16)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at adminAuth (D:\my-turborepo\apps\server\middleware\adminAuth.ts:51:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+27-Oct-2025 12:39:57:3957 [error]: Error occurred Multipart: Boundary not found
+Error: Multipart: Boundary not found
+    at new Multipart (D:\my-turborepo\node_modules\busboy\lib\types\multipart.js:233:13)
+    at getInstance (D:\my-turborepo\node_modules\busboy\lib\index.js:33:12)
+    at module.exports (D:\my-turborepo\node_modules\busboy\lib\index.js:56:10)
+    at multerMiddleware (D:\my-turborepo\node_modules\multer\lib\make-middleware.js:28:16)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at adminAuth (D:\my-turborepo\apps\server\middleware\adminAuth.ts:51:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+27-Oct-2025 13:07:34:734 [error]: Error occurred E11000 duplicate key error collection: PMS.users index: email_1 dup key: { email: "test@example.com" }
+MongoServerError: E11000 duplicate key error collection: PMS.users index: email_1 dup key: { email: "test@example.com" }
+    at <anonymous> (D:\my-turborepo\node_modules\mongodb\src\operations\insert.ts:85:25)
+    at <anonymous> (D:\my-turborepo\node_modules\mongodb\src\operations\command.ts:173:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+27-Oct-2025 15:01:33:133 [error]: Auth error: jwt expired
+TokenExpiredError: jwt expired
+    at D:\my-turborepo\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:101:10)
+    at verifyAccessToken (D:\my-turborepo\apps\server\services\authService.ts:74:14)
+    at authenticate (D:\my-turborepo\apps\server\middleware\auth.ts:26:21)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\my-turborepo\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at D:\my-turborepo\node_modules\express\lib\router\index.js:284:15
+27-Oct-2025 16:12:43:1243 [error]: Auth error: jwt expired
+TokenExpiredError: jwt expired
+    at D:\my-turborepo\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:101:10)
+    at verifyAccessToken (D:\my-turborepo\apps\server\services\authService.ts:74:14)
+    at authenticate (D:\my-turborepo\apps\server\middleware\auth.ts:26:21)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\my-turborepo\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at D:\my-turborepo\node_modules\express\lib\router\index.js:284:15
+27-Oct-2025 16:40:51:4051 [error]: Auth error: jwt expired
+TokenExpiredError: jwt expired
+    at D:\my-turborepo\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:101:10)
+    at verifyAccessToken (D:\my-turborepo\apps\server\services\authService.ts:74:14)
+    at authenticate (D:\my-turborepo\apps\server\middleware\auth.ts:26:21)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\my-turborepo\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at D:\my-turborepo\node_modules\express\lib\router\index.js:284:15
+27-Oct-2025 16:40:51:4051 [error]: Auth error: jwt expired
+TokenExpiredError: jwt expired
+    at D:\my-turborepo\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\my-turborepo\node_modules\jsonwebtoken\verify.js:101:10)
+    at verifyAccessToken (D:\my-turborepo\apps\server\services\authService.ts:74:14)
+    at authenticate (D:\my-turborepo\apps\server\middleware\auth.ts:26:21)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\my-turborepo\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\my-turborepo\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\my-turborepo\node_modules\express\lib\router\layer.js:95:5)
+    at D:\my-turborepo\node_modules\express\lib\router\index.js:284:15
